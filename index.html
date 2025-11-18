@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Advanced Quiz</h1>
+
+    <!-- Category Buttons -->
+    <div id="category-buttons" class="category-buttons">
+      <button class="category-btn" data-category="logic">Logic</button>
+      <button class="category-btn" data-category="psychology">Psychology</button>
+      <button class="category-btn" data-category="geography">Geography</button>
+      <button class="category-btn" data-category="physics">Physics</button>
+      <button class="category-btn" data-category="maths">Maths</button>
+    </div>
+
+    <!-- Progress Bar -->
+    
+
+    <!-- Timer -->
+    <div class="timer">
+      Time Left: <span id="time">15</span>s
+    </div>
+
+    <div class="quiz">
+        <h2 id="question">Question goes here</h2>
+        <div id="answer-buttons"></div>
+
+        <!-- Explanation -->
+        <p id="explanation" class="hidden"></p>
+
+        <button id="next-btn">Next</button>
+    </div>
+  </div>  
+
+  <audio id="correct-sound" src="correct.mp3"></audio>
+  <audio id="wrong-sound" src="wrong.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
